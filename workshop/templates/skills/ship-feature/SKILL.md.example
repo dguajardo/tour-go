@@ -1,0 +1,34 @@
+---
+name: ship-feature
+description: End-to-end workflow for shipping a small feature from ticket to PR-ready. Use when implementing a feature or story.
+---
+
+# Ship Feature
+
+## Prerequisites
+
+- Linked ticket or clear requirements
+- Relevant files identified via @ mentions
+
+## Steps
+
+1. **Understand** — If unfamiliar with the area, read related files (Ask mode OK)
+2. **Plan** — For 3+ file changes, write plan to `docs/plans/<ticket>.md`
+3. **Implement** — Smallest vertical slice first
+4. **Test** — Run [CUSTOMIZE: npm test / go test / pytest]
+5. **Lint** — Run [CUSTOMIZE: lint command]
+6. **Review** — Self-review diff vs main; run /agent-review
+7. **PR** — Write summary + test plan checklist
+
+## Definition of done
+
+- [ ] Acceptance criteria met
+- [ ] Tests added or updated
+- [ ] Lint passes
+- [ ] No unrelated changes
+- [ ] PR description complete
+
+## Constraints
+
+- Do not modify files outside the feature scope
+- Do not introduce new dependencies without noting in PR description

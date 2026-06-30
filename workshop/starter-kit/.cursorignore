@@ -1,0 +1,15 @@
+# Secrets and generated files — do not index
+
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Build artifacts
+/tmp/
+dist/
+bin/
+
+# Go
+vendor/
