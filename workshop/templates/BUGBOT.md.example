@@ -1,0 +1,33 @@
+# BUGBOT.md Template
+
+Copy to `.cursor/BUGBOT.md` in your repository.
+
+```markdown
+# Bugbot Review Standards
+
+## General
+
+- No secrets or credentials in code
+- No disabled/skipped tests to pass CI
+- Flag drive-by refactors unrelated to the PR purpose
+
+## [CUSTOMIZE: Language/Framework]
+
+- [CUSTOMIZE: e.g. All API routes must validate input]
+- [CUSTOMIZE: e.g. New components need Storybook stories]
+- [CUSTOMIZE: e.g. Database migrations must be reversible]
+
+## Testing
+
+- New behavior requires tests in the same PR
+- Tests must be deterministic
+- [CUSTOMIZE: coverage expectations if any]
+
+## Security
+
+- [CUSTOMIZE: auth patterns, PII handling, SQL injection rules]
+
+## Performance
+
+- [CUSTOMIZE: N+1 queries, unbounded loops, missing pagination]
+```

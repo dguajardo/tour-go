@@ -1,0 +1,58 @@
+# AGENTS.md Template
+
+Copy to your repository root. Customize every section marked [CUSTOMIZE].
+
+```markdown
+# Agent Instructions
+
+## Stack
+
+- **Language:** [CUSTOMIZE: e.g. TypeScript, Python, Go]
+- **Framework:** [CUSTOMIZE: e.g. React, FastAPI]
+- **Package manager:** [CUSTOMIZE: npm, pnpm, poetry]
+
+## Commands
+
+[CUSTOMIZE: paste your real dev commands]
+
+```bash
+# Install
+npm install
+
+# Dev server
+npm run dev
+
+# Test
+npm test
+
+# Lint
+npm run lint
+
+# Build
+npm run build
+```
+
+## Architecture
+
+[CUSTOMIZE: 3-5 bullets on how the repo is organized]
+
+- `src/` — application source
+- `tests/` — test utilities and fixtures
+
+## Conventions
+
+- [CUSTOMIZE: branch naming, commit style]
+- [CUSTOMIZE: testing requirements]
+- [CUSTOMIZE: API patterns]
+
+## Agent workflow
+
+1. Ask mode to explore unfamiliar areas
+2. Plan mode for multi-file features — save to `docs/plans/`
+3. Always run [CUSTOMIZE: test command] before done
+4. Do not modify unrelated files
+
+## Off limits
+
+- [CUSTOMIZE: e.g. infra/, production configs, migration files without approval]
+```

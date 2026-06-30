@@ -1,0 +1,20 @@
+---
+description: [CUSTOMIZE: one-line description for Agent to decide when to apply]
+globs: [CUSTOMIZE: e.g. "**/*.ts", "**/*.tsx"]
+alwaysApply: false
+---
+
+# [CUSTOMIZE: Rule Name]
+
+## [CUSTOMIZE: Section]
+
+- [CUSTOMIZE: concrete, actionable rule]
+- [CUSTOMIZE: another rule]
+
+## Examples
+
+Reference @path/to/good-example.ts rather than pasting large code blocks.
+
+## Anti-patterns
+
+- [CUSTOMIZE: what Agent should avoid]

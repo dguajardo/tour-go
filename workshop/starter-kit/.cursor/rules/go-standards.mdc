@@ -1,0 +1,41 @@
+---
+description: Go coding standards for this repository
+globs: "**/*.go"
+alwaysApply: false
+---
+
+# Go Standards
+
+## Error handling
+
+- Wrap errors with context: `fmt.Errorf("listen: %w", err)`
+- Do not use `log.Fatal` except in `main()` — return errors from library code
+- HTTP handlers: set appropriate status codes; don't leak internal errors to clients
+
+## Testing
+
+- Use table-driven tests: `tests := []struct{ name string; ...}{}`
+- Name test files `*_test.go` in the same package
+- Call `t.Helper()` in test helper functions
+- Run `go test <package>/... -v` after changes
+
+## HTTP handlers
+
+- Set `Content-Type` when returning non-default responses
+- Use `http.Server` with timeouts for production-facing servers
+- Log requests with method and path at minimum
+
+## Documentation
+
+- Exported functions and types require godoc comments
+- Package comments go in a doc.go or the first file of the package
+
+## Dependencies
+
+- Prefer stdlib over new dependencies
+- If adding a dependency, leave a brief comment in the PR explaining why
+
+## References
+
+- See @webserver/webserver.go for HTTP handler patterns
+- See @pointers/pointers.go for idiomatic Go examples
